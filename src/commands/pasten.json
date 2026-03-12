@@ -1,0 +1,13 @@
+{
+    "PASTEN": {
+        "summary": "print 126.",
+        "complexity": "O(1)",
+        "group": "connection",
+        "since": "1.0.0",
+        "arity": 1,
+        "function" : "pastenCommand",
+        "reply_schema": {
+                "const" : "126"
+        }
+    }
+}

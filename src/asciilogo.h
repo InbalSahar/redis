@@ -15,7 +15,7 @@ const char *ascii_logo =
 " (    '      ,       .-`  | `,    )     Running in %s mode\n"
 " |`-._`-...-` __...-.``-._|'` _.-'|     Port: %d\n"
 " |    `-._   `._    /     _.-'    |     PID: %ld\n"
-" |					      -`	   |     You are ADIRA!\n"
+" |					      -`	   |     You are ADIRA!!\n"
 "  `-._    `-._  `-./  _.-'    _.-'                                   \n"
 " |`-._`-._    `-.__.-'    _.-'_.-'|                                  \n"
 " |    `-._`-._        _.-'_.-'    |           https://redis.io       \n"
